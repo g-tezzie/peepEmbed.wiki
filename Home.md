@@ -13,3 +13,17 @@ Welcome to the peepEmbed wiki!
 ---
 
 (*1) この名前は https://en.wikipedia.org/wiki/Breakpoint の記述から拝借しました。
+
+---
+
+### さてプロトコルはどうしましょうか ###
+
+参考: https://sourceware.org/gdb/onlinedocs/gdb/Packets.html#Packets
+
+GDB の体系を参考にしましょうか？
+（この文書には Watchpoint がありますね。どうしましょう。）
+
+当面必要なのはメモリのリードライト m / M ですね。
+
+ログポイントのデータバッファとその制御をどうしましょうか？
+仮想 CPU を作って，そのレジスタで制御しましょうか。シングルステップ実行を放棄した時点で，実 CPU のレジスタをアクセスする意味が薄いし。
